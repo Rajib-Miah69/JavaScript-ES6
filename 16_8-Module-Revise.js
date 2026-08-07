@@ -30,10 +30,7 @@ const employee = {
     employeeAge: 28,
     employeeRoll: 69,
 }
-const keys = Object.employee(keys)
-for(let keys in employee){
-    console.log(employee[keys]);
+
+for(let values in employee){
+    console.log(employee[values]);
 }
-// for(let values in employee){
-//     console.log(employee[values]);
-// }
